@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35044822/README.md)
 # ChatFilipe — atalhos para o Radmin
 
 Esta pasta não contém agente, serviço nem servidor. O painel `chatfilipe.html` gere os dispositivos por IP e inclui atalhos para abrir o **Radmin Viewer**.
